@@ -1,0 +1,335 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Personal Website
+  </title>
+  <link href="styles.css" rel="stylesheet"/>
+  <style>
+   /* Reset and base styles */
+   body, html {
+     margin: 0;
+     padding: 0;
+     font-family: Arial, sans-serif;
+     line-height: 1.6;
+     color: #000;
+     background-color: #75a4eb; /* Light blue background for entire site */
+   }
+   a {
+     color: #4c3de9;
+     text-decoration: none;
+   }
+   a:hover {
+     text-decoration: underline;
+   }
+   ul {
+     padding-left: 1.25rem;
+   }
+   /* Navigation */
+   nav {
+     background: #fff;
+     padding: 1rem 2rem;
+     position: sticky;
+     top: 0;
+     z-index: 10;
+     box-shadow: 0 2px 4px rgb(0 0 0 / 0.1);
+   }
+   .nav-list {
+     list-style: none;
+     display: flex;
+     gap: 1.5rem;
+     margin: 0;
+   }
+   /* Hero Section with background image and transparent background */
+   #hero {
+     background-image: url('https://th.bing.com/th/id/OIP.WWrqzF63-fUk_8graUKZQwHaEK?w=175&h=150&c=6&o=7&pid=1.7&rm=3');
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     color: white;
+     text-shadow: 0 0 10px rgba(0,0,0,0.7);
+     padding: 6rem 2rem 8rem 2rem;
+     min-height: 60vh;
+     display: flex;
+     flex-direction: row;
+     justify-content: flex-start;
+     align-items: center;
+     gap: 2rem;
+     background-color: transparent; /* override light blue */
+   }
+   #hero-text {
+     max-width: 600px;
+   }
+   #hero h1 {
+     font-size: 2.5rem;
+     margin-bottom: 0.5rem;
+   }
+   #hero p {
+     font-size: 1.25rem;
+     max-width: 600px;
+   }
+   #hero img {
+     width: 200px;
+     height: 200px;
+     object-fit: cover;
+     border-radius: 8px;
+     box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+     flex-shrink: 0;
+   }
+   /* Additional hero section under home */
+   #hero-intro {
+     background-color: #e6f0ff;
+     padding: 2rem 1rem;
+     max-width: 900px;
+     margin: 0 auto 3rem auto;
+     border-radius: 6px;
+     box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+   }
+   #hero-intro h2 {
+     font-size: 2rem;
+     margin-bottom: 1rem;
+     color: #222;
+   }
+   #hero-intro p {
+     font-size: 1.1rem;
+     color: #333;
+     max-width: 700px;
+   }
+   /* Sections */
+   main {
+     max-width: 900px;
+     margin: 0 auto 2rem auto;
+     padding: 0 1rem;
+     background-color: #e6f0ff; /* Light blue background for all except hero */
+   }
+   section {
+     margin-bottom: 3rem;
+   }
+   h2 {
+     font-size: 1.75rem;
+     margin-bottom: 1rem;
+     border-bottom: 2px solid #333;
+     padding-bottom: 0.25rem;
+   }
+   h3 {
+     font-size: 1.25rem;
+     margin-bottom: 0.5rem;
+   }
+   ul li {
+     margin-bottom: 0.5rem;
+   }
+   /* Project images */
+   .project img {
+     max-width: 100%;
+     height: auto;
+     display: block;
+     margin-bottom: 0.5rem;
+     border: 1px solid #ccc;
+   }
+   /* Contact */
+   address p {
+     margin: 0.25rem 0;
+     font-style: normal;
+   }
+   /* Footer */
+   footer {
+     text-align: center;
+     padding: 1rem 0;
+     border-top: 1px solid #ccc;
+     font-size: 0.9rem;
+     color: #555;
+     background-color: #e6f0ff; /* Light blue footer background */
+   }
+   /* Responsive */
+   @media (max-width: 900px) {
+     #hero {
+       flex-direction: column;
+       padding: 4rem 1rem 6rem 1rem;
+       min-height: auto;
+       text-align: center;
+     }
+     #hero img {
+       margin-bottom: 1.5rem;
+       width: 150px;
+       height: 150px;
+     }
+     #hero-text {
+       max-width: 100%;
+     }
+     #hero h1 {
+       font-size: 2rem;
+     }
+     #hero p {
+       font-size: 1rem;
+     }
+     nav .nav-list {
+       flex-direction: column;
+       gap: 0.5rem;
+     }
+     #hero-intro {
+       padding: 1.5rem 1rem;
+       margin-bottom: 2rem;
+     }
+     #hero-intro h2 {
+       font-size: 1.5rem;
+     }
+     #hero-intro p {
+       font-size: 1rem;
+     }
+   }
+  </style>
+ </head>
+ <body>
+  <header>
+   <nav>
+    <ul class="nav-list">
+     <li>
+      <a href="#hero">
+       Home
+      </a>
+     </li>
+     <li>
+      <a href="#resume">
+       Resume
+      </a>
+     </li>
+     <li>
+      <a href="#projects">
+       Projects
+      </a>
+     </li>
+     <li>
+      <a href="#about">
+       About Me
+      </a>
+     </li>
+     <li>
+      <a href="#contact">
+       Contact Me
+      </a>
+     </li>
+    </ul>
+   </nav>
+  </header>
+  <main>
+   <section aria-label="Home hero section with introduction and image" class="hero-section" id="hero">
+    <img alt="Portrait photo of Jane Doe, a web developer, smiling and looking at the camera" height="400" width="600" src="https://scontent.fmnl25-6.fna.fbcdn.net/v/t39.30808-6/546269896_2267948430322374_2635620148863717814_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFqDZJoik837iF5preC92MjrxFks_TX8NevEWSz9Nfw13eTwx8_2KEItSDRWntOjFZbQViCvZmOGuBeyLSP-GEm&_nc_ohc=1K2I8vyUP4wQ7kNvwFpB8ws&_nc_oc=AdkSLbXeNcd_1atDuuwFGMp_Hv8-YLVBRm99n54btXS1k-IvY2ZpkaISMG4QK6QxW3g&_nc_zt=23&_nc_ht=scontent.fmnl25-6.fna&_nc_gid=saZA03DS_ic7Iky4ZNlJJg&oh=00_AfZXAbkzdWYS5TPRtkoNN-x-JTFHWMDVFe7iPSWlmuBq9w&oe=68C6F4D1"/>
+    <div id="hero-text">
+     <h1>
+      Hello, I'm Vaniza A. Abenir 
+     </h1>
+     <p>
+      A future developer.
+     </p>
+    </div>
+   </section>
+   <section aria-label="Introduction under home" id="hero-intro">
+    <h2>
+     Welcome to My Personal Website
+    </h2>
+    <p>
+     This site showcases my skills, experiences, and projects.
+    </p>
+   </section>
+   <section class="resume-section" id="resume">
+    <h2>
+     Resume
+    </h2>
+    <article class="education">
+     <h3>
+      Education
+     </h3>
+     <ul>
+      <li>
+       <strong>
+        Bachelor of Science in Computer Science
+       </strong>
+       <br/>
+       Dr.Emilio B. Espinosa Sr. Memorial State College of Agriculture and Technology.
+      </li>
+     </ul>
+    
+    <article class="skills">
+     <h3>
+      Skills
+     </h3>
+     <ul>
+      <li>
+       Phyton
+      </li>
+      <li>
+       CSS
+      </li>
+      <li>
+       C++
+      </li>
+      <li>
+       HTML
+      </li>
+     
+     </ul>
+    </article>
+   </section>
+   <section class="projects-section" id="projects">
+    <h2>
+     Projects
+    </h2>
+    <article class="project">
+     <h3>
+      Case Study in titled "CHRAVIAN PHOTOBOOTH"
+     </h3>
+       
+     </h3>
+     <img alt=" Chravian Photobooth Website defense picture" height="300" src="https://scontent.fmnl25-1.fna.fbcdn.net/v/t39.30808-6/545563462_2267948426989041_3479646108248685903_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEia75ZsHUHH-zfNYpR34nQVKJgMFAkapRUomAwUCRqlL4N98agKIbz26ickGyPMSIA8sDP9KRxpK9hyTlPHErz&_nc_ohc=GoepifMxQEAQ7kNvwE8h1uA&_nc_oc=AdkCnxeOEYZZbGE4yOPcXmGyMrCEGeyRnT4ij-V4lIC3z_xywQG4TlfvrP3P3bqb2yQ&_nc_zt=23&_nc_ht=scontent.fmnl25-1.fna&_nc_gid=jyXWndITJy3ZISIC3ZN9Tg&oh=00_AfZnTRw4Kynm27z5Yl5p-3nFdA6dSy77ql6klWoF50V_qw&oe=68C6EF22" width="600"/>
+     <p>
+      A simple photobooth consist of stickers, layout,design and etc  for the users enjoy their capture moments.
+     </p>
+    </article>
+    <article class="project">
+     <h3>
+      Case Study in titled "STORE MANAGEMENT SYSTEM" 
+     </h3>
+     <img alt="Store Management System defense picture" height="300" src="https://scontent.fmnl25-6.fna.fbcdn.net/v/t39.30808-6/545172036_2267961696987714_4614725777264210221_n.jpg?stp=cp6_dst-jpg_s600x600_tt6&_nc_cat=102&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEYzevqZhM_XKsRA2B-PLNasxsIlVbOy-SzGwiVVs7L5HWgenPpBogVyj8O_TCk16EFPKtAsFTFgdTDc5-z9Urr&_nc_ohc=v8B-k3tiP5IQ7kNvwFsBgwL&_nc_oc=AdlXDF41ckOzIFjJDXa2uP89kzG7VwiCiH2aTiC0N1Onuw75vlLMaYnQXsfY8QQnPDk&_nc_zt=23&_nc_ht=scontent.fmnl25-6.fna&_nc_gid=DwS1xPxmSvIhRXTnI4qNyg&oh=00_AfZXeA2uJnz4Q1krW1v8oNr0k2E5fJrDol56Z2DH3eqS2w&oe=68C71619" width="600"/>
+     <p>
+      This system is an inventory form of system helps the owner to manage their store easily.
+     </p>
+    </article>
+   </section>
+   <section class="about-section" id="about">
+    <h2>
+     About Me
+    </h2>
+    <p>
+     I am a dedicated student of DEBESMSCAT taking a course of Bachelor of Science in Computer Science currently a thrid year student learning to make website and many more related to my course.
+    </p>
+   </section>
+   <section class="contact-section" id="contact">
+    <h2>
+     Contact Me
+    </h2>
+    <address>
+     <p>
+      Email:
+      <a href="vanizaabenir1@gmail.com">
+       vanizaabenir1@gmail.com
+      </a>
+     </p>
+     <p>
+      Phone:
+      <a href="tel: 09307249429">
+       09307249429
+      </a>
+     </p>
+     <p>
+      Facebook:
+      <a href="https://www.facebook.com/share/17D4cPTJRF/">
+       Vaniza Basas Arcueno Abenir
+      </a>
+     </p>
+    </address>
+   </section>
+  </main>
+ 
+ </body>
+</html>
